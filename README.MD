@@ -21,7 +21,7 @@ Java, MySQL, JDBC (MySQL Connector/J), VS Code
 
 ## Project structure
 - Person.java, Student.java : classes
-- StudentService.java, StudentManager.java : interface and HashMap version
+- StudentService.java : interface 
 - DBConnection.java : database connection
 - StudentDAO.java : all database operations
 - Main.java : menu
